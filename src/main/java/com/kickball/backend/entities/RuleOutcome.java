@@ -52,4 +52,59 @@ public class RuleOutcome {
     private Integer outs;
 
     private Integer bases;
+
+    public RuleOutcome() {
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public LeagueRules getLeagueRules() {
+        return leagueRules;
+    }
+
+    public Long getLeagueRulesId() {
+        return leagueRules != null ? leagueRules.getId() : null;
+    }
+
+    public void setLeagueRules(LeagueRules leagueRules) {
+        this.leagueRules = leagueRules;
+    }
+
+    public String getOutcomeName() {
+        return outcomeName;
+    }
+
+    public void setOutcomeName(String outcomeName) {
+        this.outcomeName = outcomeName;
+    }
+
+    public List<Integer> getCount() {
+        return count;
+    }
+
+    public void setCount(List<Integer> count) {
+        this.count = count;
+    }
+
+    public Integer getOuts() {
+        return outs;
+    }
+
+    public void setOuts(Integer outs) {
+        this.outs = outs;
+    }
+
+    public Integer getBases() {
+        return bases;
+    }
+
+    public void setBases(Integer bases) {
+        this.bases = bases;
+    }
 }

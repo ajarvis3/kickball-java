@@ -1,25 +1,22 @@
 package com.kickball.backend.entities;
 
 import jakarta.persistence.*;
-import org.springframework.data.annotation.Id;
 
 import java.util.ArrayList;
 import java.util.List;
 
+@Entity
+@Table(name = "league_rules")
 public class LeagueRules {
     @Id
-    @GeneratedValue
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @ManyToOne
     @JoinColumn(name = "league_id")
     private League league;
 
-    @OneToMany(
-            mappedBy = "leaguerules",
-            cascade = CascadeType.ALL,
-            orphanRemoval = true
-    )
+    @Transient
     private List<Game> games;
 
     @ElementCollection
@@ -30,7 +27,7 @@ public class LeagueRules {
     private List<String> countTypes;
 
     @OneToMany(
-            mappedBy = "leaguerules",
+            mappedBy = "leagueRules",
             cascade = CascadeType.ALL,
             orphanRemoval = true
     )
@@ -69,6 +66,10 @@ public class LeagueRules {
         return league;
     }
 
+    public Long getLeagueId() {
+        return league != null ? league.getId() : null;
+    }
+
     public void setLeague(League league) {
         this.league = league;
     }
@@ -95,6 +96,30 @@ public class LeagueRules {
 
     public void setRuleOutcomes(List<RuleOutcome> ruleOutcomes) {
         this.ruleOutcomes = ruleOutcomes;
+    }
+
+    public Integer getMaxInnings() {
+        return maxInnings;
+    }
+
+    public void setMaxInnings(Integer maxInnings) {
+        this.maxInnings = maxInnings;
+    }
+
+    public Integer getInningMercyRule() {
+        return inningMercyRule;
+    }
+
+    public void setInningMercyRule(Integer inningMercyRule) {
+        this.inningMercyRule = inningMercyRule;
+    }
+
+    public Integer getGameMercyRule() {
+        return gameMercyRule;
+    }
+
+    public void setGameMercyRule(Integer gameMercyRule) {
+        this.gameMercyRule = gameMercyRule;
     }
 
     public Integer getVersion() {

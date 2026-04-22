@@ -5,6 +5,8 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+@Entity
+@Table(name = "seasons")
 public class Season {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -50,6 +52,10 @@ public class Season {
 
     public League getLeague() {
         return league;
+    }
+
+    public Long getLeagueId() {
+        return league != null ? league.getId() : null;
     }
 
     public void setLeague(League league) {

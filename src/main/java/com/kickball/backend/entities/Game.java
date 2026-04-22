@@ -59,6 +59,18 @@ public class Game {
         this.id = id;
     }
 
+    public Season getSeason() {
+        return season;
+    }
+
+    public Long getSeasonId() {
+        return season != null ? season.getId() : null;
+    }
+
+    public void setSeason(Season season) {
+        this.season = season;
+    }
+
     public List<AtBats> getAtbats() {
         return atbats;
     }
@@ -82,12 +94,20 @@ public class Game {
         return homeTeam;
     }
 
+    public Long getHomeTeamId() {
+        return homeTeam != null ? homeTeam.getId() : null;
+    }
+
     public void setHomeTeam(Team homeTeam) {
         this.homeTeam = homeTeam;
     }
 
     public Team getAwayTeam() {
         return awayTeam;
+    }
+
+    public Long getAwayTeamId() {
+        return awayTeam != null ? awayTeam.getId() : null;
     }
 
     public void setAwayTeam(Team awayTeam) {

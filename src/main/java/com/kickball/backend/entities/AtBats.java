@@ -57,12 +57,20 @@ public class AtBats {
         return game;
     }
 
+    public Long getGameId() {
+        return game != null ? game.getId() : null;
+    }
+
     public void setGame(Game game) {
         this.game = game;
     }
 
     public Player getPlayer() {
         return player;
+    }
+
+    public Long getPlayerId() {
+        return player != null ? player.getId() : null;
     }
 
     public void setPlayer(Player player) {

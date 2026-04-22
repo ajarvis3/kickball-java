@@ -50,9 +50,12 @@ public class LeagueRulesService {
                 : ServiceSupport.requireEntity(leagueRepository, leagueRulesDTO.getLeagueId(), "League");
         leagueRules.setLeague(league);
         leagueRules.setCountTypes(leagueRulesDTO.getCountTypes());
+        leagueRules.setOutsPerInning(leagueRulesDTO.getOutsPerInning());
         leagueRules.setMaxInnings(leagueRulesDTO.getMaxInnings());
         leagueRules.setInningMercyRule(leagueRulesDTO.getInningMercyRule());
         leagueRules.setGameMercyRule(leagueRulesDTO.getGameMercyRule());
+        leagueRules.setAllowTiedExtraInnings(leagueRulesDTO.getAllowTiedExtraInnings());
+        leagueRules.setIgnoreInningMercyRuleInFinalInning(leagueRulesDTO.getIgnoreInningMercyRuleInFinalInning());
         leagueRules.setVersion(leagueRulesDTO.getVersion());
     }
 }

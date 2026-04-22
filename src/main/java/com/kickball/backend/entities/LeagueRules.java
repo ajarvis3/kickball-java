@@ -33,6 +33,8 @@ public class LeagueRules {
     )
     private List<RuleOutcome> ruleOutcomes;
 
+    private Integer outsPerInning;
+
     // The below will need to be overridable by the umpire at game time
     // for exceptional cases
     private Integer maxInnings;
@@ -41,12 +43,19 @@ public class LeagueRules {
 
     private Integer gameMercyRule;
 
+    private Boolean allowTiedExtraInnings;
+
+    private Boolean ignoreInningMercyRuleInFinalInning;
+
     private Integer version;
 
     public LeagueRules() {
         this.games = new ArrayList<>();
         this.countTypes = new ArrayList<>(List.of("Balls", "Strikes"));
         this.ruleOutcomes = new ArrayList<>(); // nothing advances automatically
+        this.outsPerInning = 3;
+        this.allowTiedExtraInnings = true;
+        this.ignoreInningMercyRuleInFinalInning = false;
     }
 
     public LeagueRules(League league) {
@@ -98,6 +107,14 @@ public class LeagueRules {
         this.ruleOutcomes = ruleOutcomes;
     }
 
+    public Integer getOutsPerInning() {
+        return outsPerInning;
+    }
+
+    public void setOutsPerInning(Integer outsPerInning) {
+        this.outsPerInning = outsPerInning;
+    }
+
     public Integer getMaxInnings() {
         return maxInnings;
     }
@@ -120,6 +137,22 @@ public class LeagueRules {
 
     public void setGameMercyRule(Integer gameMercyRule) {
         this.gameMercyRule = gameMercyRule;
+    }
+
+    public Boolean getAllowTiedExtraInnings() {
+        return allowTiedExtraInnings;
+    }
+
+    public void setAllowTiedExtraInnings(Boolean allowTiedExtraInnings) {
+        this.allowTiedExtraInnings = allowTiedExtraInnings;
+    }
+
+    public Boolean getIgnoreInningMercyRuleInFinalInning() {
+        return ignoreInningMercyRuleInFinalInning;
+    }
+
+    public void setIgnoreInningMercyRuleInFinalInning(Boolean ignoreInningMercyRuleInFinalInning) {
+        this.ignoreInningMercyRuleInFinalInning = ignoreInningMercyRuleInFinalInning;
     }
 
     public Integer getVersion() {

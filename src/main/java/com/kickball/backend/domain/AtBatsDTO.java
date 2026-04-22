@@ -10,6 +10,7 @@ public class AtBatsDTO {
     private String outcome;
     private Integer rbis;
     private Integer outs;
+    private Integer bases;
 
     public Long getId() {
         return id;
@@ -65,5 +66,13 @@ public class AtBatsDTO {
 
     public void setOuts(Integer outs) {
         this.outs = outs;
+    }
+
+    public Integer getBases() {
+        return bases;
+    }
+
+    public void setBases(Integer bases) {
+        this.bases = bases;
     }
 }

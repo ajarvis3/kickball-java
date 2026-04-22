@@ -65,5 +65,15 @@ public class GameService {
         game.setHomeScore(gameDTO.getHomeScore());
         game.setAwayScore(gameDTO.getAwayScore());
         game.setGameTime(gameDTO.getGameTime());
+        game.setCurrentInning(gameDTO.getCurrentInning() != null ? gameDTO.getCurrentInning() : 1);
+        game.setInningHalf(gameDTO.getInningHalf() != null ? gameDTO.getInningHalf() : "TOP");
+        game.setCurrentOuts(gameDTO.getCurrentOuts() != null ? gameDTO.getCurrentOuts() : 0);
+        game.setHomeRunsByInning(gameDTO.getHomeRunsByInning() != null ? gameDTO.getHomeRunsByInning() : game.getHomeRunsByInning());
+        game.setAwayRunsByInning(gameDTO.getAwayRunsByInning() != null ? gameDTO.getAwayRunsByInning() : game.getAwayRunsByInning());
+        game.setBaseRunnerPlayerIds(gameDTO.getBaseRunnerPlayerIds() != null ? gameDTO.getBaseRunnerPlayerIds() : game.getBaseRunnerPlayerIds());
+        game.setCompleted(gameDTO.getCompleted() != null ? gameDTO.getCompleted() : false);
+        game.setCompletionReason(gameDTO.getCompletionReason() != null ? gameDTO.getCompletionReason() : "");
+        game.setIgnoreMaxInnings(gameDTO.getIgnoreMaxInnings() != null ? gameDTO.getIgnoreMaxInnings() : false);
+        game.setIgnoreMercyRule(gameDTO.getIgnoreMercyRule() != null ? gameDTO.getIgnoreMercyRule() : false);
     }
 }

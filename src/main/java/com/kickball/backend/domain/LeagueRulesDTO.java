@@ -6,9 +6,12 @@ public class LeagueRulesDTO {
     private Long id;
     private Long leagueId;
     private List<String> countTypes;
+    private Integer outsPerInning;
     private Integer maxInnings;
     private Integer inningMercyRule;
     private Integer gameMercyRule;
+    private Boolean allowTiedExtraInnings;
+    private Boolean ignoreInningMercyRuleInFinalInning;
     private Integer version;
 
     public Long getId() {
@@ -35,6 +38,14 @@ public class LeagueRulesDTO {
         this.countTypes = countTypes;
     }
 
+    public Integer getOutsPerInning() {
+        return outsPerInning;
+    }
+
+    public void setOutsPerInning(Integer outsPerInning) {
+        this.outsPerInning = outsPerInning;
+    }
+
     public Integer getMaxInnings() {
         return maxInnings;
     }
@@ -57,6 +68,22 @@ public class LeagueRulesDTO {
 
     public void setGameMercyRule(Integer gameMercyRule) {
         this.gameMercyRule = gameMercyRule;
+    }
+
+    public Boolean getAllowTiedExtraInnings() {
+        return allowTiedExtraInnings;
+    }
+
+    public void setAllowTiedExtraInnings(Boolean allowTiedExtraInnings) {
+        this.allowTiedExtraInnings = allowTiedExtraInnings;
+    }
+
+    public Boolean getIgnoreInningMercyRuleInFinalInning() {
+        return ignoreInningMercyRuleInFinalInning;
+    }
+
+    public void setIgnoreInningMercyRuleInFinalInning(Boolean ignoreInningMercyRuleInFinalInning) {
+        this.ignoreInningMercyRuleInFinalInning = ignoreInningMercyRuleInFinalInning;
     }
 
     public Integer getVersion() {

@@ -33,11 +33,14 @@ public class AtBats {
 
     private Integer outs;
 
+    private Integer bases;
+
     public AtBats() {
         count = new ArrayList<>();
         outcome = "";
         rbis = 0;
         outs = 0;
+        bases = 0;
     }
 
     public AtBats(Game game, Player player) {
@@ -107,5 +110,13 @@ public class AtBats {
 
     public void setOuts(Integer outs) {
         this.outs = outs;
+    }
+
+    public Integer getBases() {
+        return bases;
+    }
+
+    public void setBases(Integer bases) {
+        this.bases = bases;
     }
 }

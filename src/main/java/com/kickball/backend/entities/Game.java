@@ -14,6 +14,10 @@ public class Game {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "season_id")
+    private Season season;
+
     @ManyToOne
     @JoinColumn(name = "team_id")
     private Team homeTeam;

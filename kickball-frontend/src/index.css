@@ -1,0 +1,64 @@
+:root {
+  --canvas: #f3eee2;
+  --canvas-deep: #e6ddca;
+  --surface: rgba(255, 252, 245, 0.78);
+  --surface-solid: #fffaf2;
+  --line: rgba(113, 86, 40, 0.18);
+  --line-strong: rgba(113, 86, 40, 0.34);
+  --ink: #20180d;
+  --muted: #635646;
+  --accent: #1d7a5c;
+  --danger: #b44b2b;
+  --shadow: 0 24px 60px rgba(41, 32, 14, 0.12);
+  --sans: Georgia, 'Times New Roman', serif;
+  --mono: 'Courier New', Courier, monospace;
+  font: 17px/1.5 var(--sans);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(29, 122, 92, 0.08), transparent 28rem),
+    radial-gradient(circle at top right, rgba(180, 75, 43, 0.08), transparent 26rem),
+    linear-gradient(180deg, var(--canvas) 0%, var(--canvas-deep) 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: min(1380px, 100%);
+  margin: 0 auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
